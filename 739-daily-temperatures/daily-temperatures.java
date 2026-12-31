@@ -5,7 +5,7 @@ class Solution {
         for(int i = 0 ; i < temperatures.length ; i++){
             while(!stack.isEmpty() && temperatures[stack.peek()] < temperatures[i]){
                 int pop = stack.pop();
-                res[pop] = i - pop;
+                res[pop] = i - pop;//REMOVE THE TEMPERATURE WE ENCOUNTERED IN BETWEEN THAT FOLLOWS THE RULE
             }
             stack.push(i);
         }
